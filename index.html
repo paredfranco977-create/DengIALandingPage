@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DENG.IA - Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Swiper CSS para el carrusel de Notas -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    
+    <!-- FontAwesome para los íconos de redes sociales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Fondo Degradado Animado -->
+    <div class="bg-gradient"></div>
+
+    <!-- Barra de Navegación -->
+    <nav id="navbar">
+        <ul>
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#sobre-nosotros">SOBRE NOSOTROS</a></li>
+            <li><a href="#notas">NOTAS</a></li>
+            <li><a href="#acceder">ACCEDER</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección 1: Inicio -->
+    <section id="inicio" class="section-container anim-fade-up">
+        <div class="inicio-header">
+            <img src="Logo dengia.png" alt="DENG.IA Logo" class="main-logo">
+        </div>
+        <div class="inicio-content">
+            <div class="text-bubble left-bubble anim-slide-right">
+                <p>El chatbot creado por un equipo de estudiantes en Lomas se trata de un asistente virtual e interactivo impulsado por IA que ayuda a la comunidad a resolver dudas y tomar medidas preventivas inmediatas en el hogar para que ningún vecino llegue tarde a prevenir el dengue.</p>
+            </div>
+            
+            <div class="center-image anim-scale-up">
+                <!-- Reemplazar con la imagen de la interfaz real del chat -->
+                <img src="interfaz_chat.png" alt="Interfaz de Deng.IA" class="chat-mockup" onerror="this.src='https://via.placeholder.com/400x300/5933FF/FFFFFF?text=Interfaz+Chat'">
+            </div>
+            
+            <div class="text-bubble right-bubble anim-slide-left">
+                <p>DENG.IA es un proyecto diseñado para solucionar la dispersión de datos oficiales y traducir el lenguaje médico complejo en hábitos cotidianos de prevención para los vecinos. El asistente virtual funciona como un canal único y accesible que guía a la comunidad antes y durante los brotes de verano, indicando qué acciones tomar en el hogar, cómo realizarlas y en qué momento actuar de manera concreta.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: Sobre Nosotros -->
+    <section id="sobre-nosotros" class="section-container">
+        <h2 class="section-title anim-fade-up">Sobre Nosotros</h2>
+        <div class="cards-container">
+            
+            <!-- Tarjeta 1 -->
+            <div class="profile-card anim-fade-up" style="animation-delay: 0.1s;" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                <div class="card-content">
+                    <img src="MAGA.png" alt="Carla M. Stefaninski" class="avatar" onerror="this.src='https://via.placeholder.com/150/AD9BFF/FFFFFF?text=Carla'">
+                    <h3>Carla M. Stefaninski</h3>
+                    <p class="role">Coordinadora</p>
+                    <a href="https://instagram.com/cstefaninski" target="_blank" rel="noopener noreferrer" class="ig-btn">
+                        <i class="fab fa-instagram"></i> @cstefaninski
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="profile-card anim-fade-up" style="animation-delay: 0.2s;" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                <div class="card-content">
+                    <img src="FRANCO.png" alt="Franco A. Pared" class="avatar" onerror="this.src='https://via.placeholder.com/150/AD9BFF/FFFFFF?text=Franco'">
+                    <h3>Franco A. Pared</h3>
+                    <p class="role">Director de arte</p>
+                    <a href="https://instagram.com/ffranag" target="_blank" rel="noopener noreferrer" class="ig-btn">
+                        <i class="fab fa-instagram"></i> @ffranag
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="profile-card anim-fade-up" style="animation-delay: 0.3s;" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                <div class="card-content">
+                    <img src="LUBILLAN.png" alt="Luciana Billian" class="avatar" onerror="this.src='https://via.placeholder.com/150/AD9BFF/FFFFFF?text=Luciana'">
+                    <h3>Luciana Billian</h3>
+                    <p class="role">Redactora</p>
+                    <a href="https://instagram.com/lucianabillan" target="_blank" rel="noopener noreferrer" class="ig-btn">
+                        <i class="fab fa-instagram"></i> @lucianabillan
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 4 -->
+            <div class="profile-card anim-fade-up" style="animation-delay: 0.4s;" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                <div class="card-content">
+                    <img src="CANDE.png" alt="Candela Santoro" class="avatar" onerror="this.src='https://via.placeholder.com/150/AD9BFF/FFFFFF?text=Candela'">
+                    <h3>Candela Santoro</h3>
+                    <p class="role">Comunicación estratégica</p>
+                    <a href="https://instagram.com/candesantoro__" target="_blank" rel="noopener noreferrer" class="ig-btn">
+                        <i class="fab fa-instagram"></i> @candesantoro__
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección 3: Notas -->
+    <section id="notas" class="section-container">
+        <h2 class="section-title anim-fade-up">Notas y Prensa</h2>
+        
+        <div class="swiper mySwiper anim-scale-up">
+            <div class="swiper-wrapper">
+                
+                <div class="swiper-slide">
+                    <div class="nota-card">
+                        <h3>Economía Sustentable</h3>
+                        <p>Deng-IA: el proyecto universitario que busca anticiparse al dengue.</p>
+                        <a href="https://economiasustentable.com/noticias/deng-ia-proyecto-universitario-que-busca-anticiparse-dengue/" target="_blank" rel="noopener noreferrer" class="leer-mas">Leer Nota</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="nota-card">
+                        <h3>AUNO</h3>
+                        <p>Estudiantes de Sociales UNLZ crearon un chatbot gratuito que responde consultas y ayuda a prevenir el dengue.</p>
+                        <a href="https://auno.org.ar/estudiantes-de-sociales-unlz-crearon-un-chatbot-gratuito-que-responde-consultas-y-ayuda-a-prevenir-el-dengue" target="_blank" rel="noopener noreferrer" class="leer-mas">Leer Nota</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="nota-card">
+                        <h3>LU24</h3>
+                        <p>Estudiantes de la UNLZ crearon un chatbot con Inteligencia Artificial.</p>
+                        <a href="https://www.lu24.com.ar/provinciales/audio-supernino-estudiantes-de-la-unlz-crearon-un-chatbot-con-inteligencia-artif" target="_blank" rel="noopener noreferrer" class="leer-mas">Leer Nota</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="nota-card">
+                        <h3>InfoRegión</h3>
+                        <p>Estudiantes crearon chatbot con inteligencia artificial para prevenir el dengue.</p>
+                        <a href="https://www.inforegion.com.ar/2026/10/29/estudiantes-de-la-unlz-crearon-un-chatbot-con-inteligencia-artificial-para-prevenir-el-dengue/" target="_blank" rel="noopener noreferrer" class="leer-mas">Leer Nota</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="nota-card">
+                        <h3>Desde El Conocimiento</h3>
+                        <p>Ante la amenaza del Superniño, estudiantes crean Deng.IA.</p>
+                        <a href="https://desdeelconocimiento.com.ar/ante-la-amenaza-del-supernino-estudiantes-de-la-unlz-crean-deng-ia-un-chatbot-con-inteligencia-artificial-para-prevenir-el-dengue/" target="_blank" rel="noopener noreferrer" class="leer-mas">Leer Nota</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="nota-card">
+                        <h3>PicoTecno</h3>
+                        <p>Estudiantes de la UNLZ crean Deng.IA para prevenir el dengue.</p>
+                        <a href="https://www.picotecno.com/argentina/2026/11/02/estudiantes-de-la-unlz-crean-deng-ia-un-chatbot-con-ia-para-prevenir-el-dengue" target="_blank" rel="noopener noreferrer" class="leer-mas">Leer Nota</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="nota-card">
+                        <h3>Noticias Ambientales</h3>
+                        <p>Chatbot con inteligencia artificial para prevenir ante nuevas epidemias.</p>
+                        <a href="https://noticiasambientales.com/innovacion/estudiantes-de-la-unlz-crean-un-chatbot-con-inteligencia-artificial-para-prevenir-el-dengue-ante-el-riesgo-de-nuevas-epidemias/" target="_blank" rel="noopener noreferrer" class="leer-mas">Leer Nota</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="nota-card">
+                        <h3>Agencia Comba</h3>
+                        <p>Etiquetas: Deng.IA en Agencia Comba.</p>
+                        <a href="https://agenciacomba.com.ar/etiquetas/deng-ia/" target="_blank" rel="noopener noreferrer" class="leer-mas">Leer Nota</a>
+                    </div>
+                </div>
+
+            </div>
+            <!-- Paginación -->
+            <div class="swiper-pagination"></div>
+            <!-- Navegación -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+    <!-- Sección 4: Acceder -->
+    <section id="acceder" class="section-container anim-fade-up">
+        <h2 class="section-title">Empezá a cuidarte hoy</h2>
+        <a href="https://dia8publicidad.com/unlz/dm/dengia/" class="specular-btn">
+            ACCEDER AL CHAT
+            <span class="shine"></span>
+        </a>
+    </section>
+
+    <!-- Footer Flotante con Logo Loop (Redes + Universidad y Facultades) -->
+    <div class="logo-loop-container">
+        <div class="marquee">
+            <div class="marquee-content">
+                <!-- Set 1 -->
+                <a href="https://www.instagram.com/deng.ia.chatbot/" target="_blank" rel="noopener noreferrer" class="loop-item insta" aria-label="Instagram Deng.IA"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@deng.ia.chatbot" target="_blank" rel="noopener noreferrer" class="loop-item tiktok" aria-label="TikTok Deng.IA"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.youtube.com/@dengIA-unlz" target="_blank" rel="noopener noreferrer" class="loop-item yt" aria-label="YouTube Deng.IA"><i class="fab fa-youtube"></i></a>
+                <div class="loop-item avatar-icon"><img src="avatar.png" alt="DengIA Avatar" onerror="this.src='https://via.placeholder.com/50x50/5933FF/FFFFFF?text=D'"></div>
+                <a href="https://www.unlz.edu.ar/" target="_blank" rel="noopener noreferrer" class="loop-logo" aria-label="Universidad Nacional de Lomas de Zamora"><img src="LOGO UNLZ.png" alt="UNLZ"></a>
+                <a href="https://sociales.unlz.edu.ar/" target="_blank" rel="noopener noreferrer" class="loop-logo" aria-label="Facultad de Ciencias Sociales UNLZ"><img src="LOGO SOCIALES.png" alt="Facultad de Ciencias Sociales UNLZ"></a>
+                <a href="https://agrarias.unlz.edu.ar/" target="_blank" rel="noopener noreferrer" class="loop-logo" aria-label="Facultad de Ciencias Agrarias UNLZ"><img src="LOGO AGRARIAS.png" alt="Facultad de Ciencias Agrarias UNLZ"></a>
+                <a href="https://labdes.unlz.edu.ar/" target="_blank" rel="noopener noreferrer" class="loop-logo" aria-label="LABDES UNLZ"><img src="LOGO LABDES.png" alt="LABDES UNLZ"></a>
+
+                <!-- Set 2: Duplicado exacto para desplazamiento infinito continuo -->
+                <a href="https://www.instagram.com/deng.ia.chatbot/" target="_blank" rel="noopener noreferrer" class="loop-item insta" aria-label="Instagram Deng.IA"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@deng.ia.chatbot" target="_blank" rel="noopener noreferrer" class="loop-item tiktok" aria-label="TikTok Deng.IA"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.youtube.com/@dengIA-unlz" target="_blank" rel="noopener noreferrer" class="loop-item yt" aria-label="YouTube Deng.IA"><i class="fab fa-youtube"></i></a>
+                <div class="loop-item avatar-icon"><img src="avatar.png" alt="DengIA Avatar" onerror="this.src='https://via.placeholder.com/50x50/5933FF/FFFFFF?text=D'"></div>
+                <a href="https://www.unlz.edu.ar/" target="_blank" rel="noopener noreferrer" class="loop-logo" aria-label="Universidad Nacional de Lomas de Zamora"><img src="LOGO UNLZ.png" alt="UNLZ"></a>
+                <a href="https://sociales.unlz.edu.ar/" target="_blank" rel="noopener noreferrer" class="loop-logo" aria-label="Facultad de Ciencias Sociales UNLZ"><img src="LOGO SOCIALES.png" alt="Facultad de Ciencias Sociales UNLZ"></a>
+                <a href="https://agrarias.unlz.edu.ar/" target="_blank" rel="noopener noreferrer" class="loop-logo" aria-label="Facultad de Ciencias Agrarias UNLZ"><img src="LOGO AGRARIAS.png" alt="Facultad de Ciencias Agrarias UNLZ"></a>
+                <a href="https://labdes.unlz.edu.ar/" target="_blank" rel="noopener noreferrer" class="loop-logo" aria-label="LABDES UNLZ"><img src="LOGO LABDES.png" alt="LABDES UNLZ"></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts externos -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    
+    <!-- Script principal -->
+    <script src="app.js"></script>
+</body>
+</html>
